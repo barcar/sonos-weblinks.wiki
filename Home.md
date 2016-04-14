@@ -1,4 +1,7 @@
-This project consists of an NMAP NSE script to scan a network for Sonos devices and an XSL file to style the XML output into a handy webpage with links to web interface items for each device.
+This project consists of
+
+1. an [NMAP NSE script](https://nmap.org/book/nse.html) to scan a network for [Sonos](http://www.sonos.com/) devices and 
+2. an XSL file to style the XML output into a handy webpage with links to web interface items for each device.
 
 The dynamic nature of the scan avoids the need to maintain a static list of links as you add devices or change IP addresses.
 
